@@ -119,6 +119,7 @@
             label2.Size = new Size(46, 15);
             label2.TabIndex = 4;
             label2.Text = "Loglar :";
+            label2.DoubleClick += label2_DoubleClick;
             // 
             // clbTable
             // 
@@ -133,9 +134,10 @@
             label3.AutoSize = true;
             label3.Location = new Point(87, 105);
             label3.Name = "label3";
-            label3.Size = new Size(54, 15);
+            label3.Size = new Size(55, 15);
             label3.TabIndex = 6;
             label3.Text = "Tablolar :";
+            label3.DoubleClick += label3_DoubleClick;
             // 
             // panel1
             // 
@@ -275,7 +277,7 @@
             rbOneFile.Enabled = false;
             rbOneFile.Location = new Point(97, 5);
             rbOneFile.Name = "rbOneFile";
-            rbOneFile.Size = new Size(93, 19);
+            rbOneFile.Size = new Size(94, 19);
             rbOneFile.TabIndex = 10;
             rbOneFile.Text = "Tek bir dosya";
             rbOneFile.UseVisualStyleBackColor = true;
@@ -356,7 +358,7 @@
             cbMaxMinActive.CheckState = CheckState.Checked;
             cbMaxMinActive.Location = new Point(445, 194);
             cbMaxMinActive.Name = "cbMaxMinActive";
-            cbMaxMinActive.Size = new Size(184, 19);
+            cbMaxMinActive.Size = new Size(183, 19);
             cbMaxMinActive.TabIndex = 15;
             cbMaxMinActive.Text = "Max min olayınıda kontrol et !";
             cbMaxMinActive.UseVisualStyleBackColor = true;
@@ -378,7 +380,7 @@
             cbMaxMinMessageActive.CheckState = CheckState.Checked;
             cbMaxMinMessageActive.Location = new Point(664, 174);
             cbMaxMinMessageActive.Name = "cbMaxMinMessageActive";
-            cbMaxMinMessageActive.Size = new Size(173, 19);
+            cbMaxMinMessageActive.Size = new Size(172, 19);
             cbMaxMinMessageActive.TabIndex = 17;
             cbMaxMinMessageActive.Text = "Max Min Mesajlarını yazdır !";
             cbMaxMinMessageActive.UseVisualStyleBackColor = true;

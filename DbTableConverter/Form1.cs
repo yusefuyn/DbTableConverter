@@ -236,5 +236,15 @@ namespace DbTableConverter
             if (rbSqlite.Checked)
                 txtConnectionString.Text = "Data Source=c:\\mydb.db;Version=3;";
         }
+
+        private void label3_DoubleClick(object sender, EventArgs e)
+        {
+            new Form2().Show();
+        }
+
+        private void label2_DoubleClick(object sender, EventArgs e)
+        {
+            new Form3().Show();
+        }
     }
 }
