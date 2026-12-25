@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            components = new System.ComponentModel.Container();
             txtConnectionString = new TextBox();
             label1 = new Label();
             btnConnect = new Button();
@@ -70,10 +71,14 @@
             tbPropertyAttributes = new TextBox();
             label12 = new Label();
             tbUsings = new TextBox();
+            contextMenuStrip1 = new ContextMenuStrip(components);
+            toolStripMenuItem1 = new ToolStripMenuItem();
+            toolStripMenuItem2 = new ToolStripMenuItem();
             panel1.SuspendLayout();
             panel2.SuspendLayout();
             panel3.SuspendLayout();
             panel4.SuspendLayout();
+            contextMenuStrip1.SuspendLayout();
             SuspendLayout();
             // 
             // txtConnectionString
@@ -119,7 +124,6 @@
             label2.Size = new Size(46, 15);
             label2.TabIndex = 4;
             label2.Text = "Loglar :";
-            label2.DoubleClick += label2_DoubleClick;
             // 
             // clbTable
             // 
@@ -137,7 +141,6 @@
             label3.Size = new Size(55, 15);
             label3.TabIndex = 6;
             label3.Text = "Tablolar :";
-            label3.DoubleClick += label3_DoubleClick;
             // 
             // panel1
             // 
@@ -491,11 +494,32 @@
             tbUsings.Size = new Size(532, 23);
             tbUsings.TabIndex = 28;
             // 
+            // contextMenuStrip1
+            // 
+            contextMenuStrip1.Items.AddRange(new ToolStripItem[] { toolStripMenuItem1, toolStripMenuItem2 });
+            contextMenuStrip1.Name = "contextMenuStrip1";
+            contextMenuStrip1.Size = new Size(150, 48);
+            // 
+            // toolStripMenuItem1
+            // 
+            toolStripMenuItem1.Name = "toolStripMenuItem1";
+            toolStripMenuItem1.Size = new Size(149, 22);
+            toolStripMenuItem1.Text = "Sql To Ag Grid";
+            toolStripMenuItem1.Click += toolStripMenuItem1_Click;
+            // 
+            // toolStripMenuItem2
+            // 
+            toolStripMenuItem2.Name = "toolStripMenuItem2";
+            toolStripMenuItem2.Size = new Size(149, 22);
+            toolStripMenuItem2.Text = "C# To Ag Grid";
+            toolStripMenuItem2.Click += toolStripMenuItem2_Click;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1119, 775);
+            ContextMenuStrip = contextMenuStrip1;
             Controls.Add(label12);
             Controls.Add(tbUsings);
             Controls.Add(Label11);
@@ -537,6 +561,7 @@
             panel3.PerformLayout();
             panel4.ResumeLayout(false);
             panel4.PerformLayout();
+            contextMenuStrip1.ResumeLayout(false);
             ResumeLayout(false);
             PerformLayout();
         }
@@ -585,5 +610,8 @@
         private RadioButton rbPostgresql;
         private RadioButton rbMysql;
         private RadioButton rbSqlite;
+        private ContextMenuStrip contextMenuStrip1;
+        private ToolStripMenuItem toolStripMenuItem1;
+        private ToolStripMenuItem toolStripMenuItem2;
     }
 }

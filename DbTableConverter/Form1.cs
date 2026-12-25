@@ -237,14 +237,14 @@ namespace DbTableConverter
                 txtConnectionString.Text = "Data Source=c:\\mydb.db;Version=3;";
         }
 
-        private void label3_DoubleClick(object sender, EventArgs e)
-        {
-            new Form2().Show();
-        }
-
-        private void label2_DoubleClick(object sender, EventArgs e)
+        private void toolStripMenuItem2_Click(object sender, EventArgs e)
         {
             new Form3().Show();
+        }
+
+        private void toolStripMenuItem1_Click(object sender, EventArgs e)
+        {
+            new Form2().Show();
         }
     }
 }

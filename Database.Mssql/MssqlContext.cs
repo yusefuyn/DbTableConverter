@@ -79,11 +79,27 @@ WHERE t.name = '" + TableName.ToString() + "' ORDER BY t.name, c.column_id;";
 
             else if (dynamic == "nvarchar")
                 return ColumnTypeEnum.String;
+
+            else if (dynamic == "tinyint")
+                return ColumnTypeEnum.Byte;
+
+            else if (dynamic == "float")
+                return ColumnTypeEnum.Double;
+
+            else if (dynamic == "real")
+                return ColumnTypeEnum.Float;
+
+            else if (dynamic == "decimal" || dynamic == "numeric" || dynamic == "money" || dynamic == "smallmoney")
+                return ColumnTypeEnum.Decimal;
+
             else if (dynamic == "datetime")
                 return ColumnTypeEnum.DateTime;
 
             else if (dynamic == "money")
                 return ColumnTypeEnum.BigInteger;
+
+            else if (dynamic == "bit")
+                return ColumnTypeEnum.Boolean;
 
             return ColumnTypeEnum.String;
         }

@@ -27,6 +27,11 @@ namespace Entities
         Boolean,
         Date,
         Time,
-        DateTime
+        DateTime,
+        Byte,
+        Bit,
+        Float,
+        Double,
+        Decimal
     }
 }

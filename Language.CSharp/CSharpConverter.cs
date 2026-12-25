@@ -118,6 +118,64 @@ namespace Language.CSharp
 
                     return "float";
 
+                case ColumnTypeEnum.Byte:
+                    if (options.AllFeaturesIsNullable)
+                        return "byte?";
+
+                    if (dataType.IsNullable)
+                        return "byte?";
+
+                    return "byte";
+
+
+                case ColumnTypeEnum.Bit:
+                    if (options.AllFeaturesIsNullable)
+                        return "bool?";
+
+                    if (dataType.IsNullable)
+                        return "bool?";
+
+                    return "bool";
+
+                case ColumnTypeEnum.Boolean:
+                    if (options.AllFeaturesIsNullable)
+                        return "bool?";
+
+                    if (dataType.IsNullable)
+                        return "bool?";
+
+                    return "bool";
+
+
+                case ColumnTypeEnum.Decimal:
+                    if (options.AllFeaturesIsNullable)
+                        return "decimal?";
+
+                    if (dataType.IsNullable)
+                        return "decimal?";
+
+                    return "bool";
+
+
+                case ColumnTypeEnum.Float:
+                    if (options.AllFeaturesIsNullable)
+                        return "float?";
+
+                    if (dataType.IsNullable)
+                        return "float?";
+
+                    return "float";
+
+                case ColumnTypeEnum.Double:
+                    if (options.AllFeaturesIsNullable)
+                        return "double?";
+
+                    if (dataType.IsNullable)
+                        return "double?";
+
+                    return "double";
+
+
                 case ColumnTypeEnum.Date:
                     if (options.AllFeaturesIsNullable)
                         return "DateTime?";
